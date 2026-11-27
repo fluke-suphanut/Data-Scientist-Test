@@ -8,6 +8,8 @@ Portfolio: https://suphanut.pages.dev
 
 ## What it does
 
+The notebook file names start with `ข้อ`, Thai for "question", so `ข้อ_1` means Question 1.
+
 - `ข้อ_1_Data_Wrangling.ipynb` (Question 1) cleans a table with the columns
   `id`, `department`, `work_hours` and `performance_score`. It:
   - converts the columns to the correct types,
