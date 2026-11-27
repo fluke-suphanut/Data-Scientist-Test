@@ -1,5 +1,7 @@
 # Data-Scientist-Test
 
+![Banner: three open notebooks under a broom sweeping dots into a row, two bowls of sorted dots and a magnifying glass](docs/banner.png)
+
 Three Google Colab notebooks that answer a three-question data scientist test.
 
 Portfolio: https://suphanut.pages.dev
