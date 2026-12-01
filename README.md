@@ -1,14 +1,34 @@
 # Data-Scientist-Test
 
-![Banner: three open notebooks under a broom sweeping dots into a row, two bowls of sorted dots and a magnifying glass](docs/banner.png)
+> Three Google Colab notebooks that answer a three-question data scientist test, for readers who want to see the submitted solutions.
+
+## Overview
 
 Three Google Colab notebooks that answer a three-question data scientist test.
 
-Portfolio: https://suphanut.pages.dev
-
-## What it does
-
 The notebook file names start with `ข้อ`, Thai for "question", so `ข้อ_1` means Question 1.
+
+## Objectives
+
+The repository name and the question-numbered notebook names show that this is a submission for a data scientist test. The repository does not name the company or test.
+
+## Key Features
+
+- Question 1: data wrangling with pandas.
+- Question 2: a logistic regression mini task with scikit-learn.
+- Question 3: a logic puzzle that builds a duty schedule with `itertools`.
+
+## Architecture
+
+The repository holds three independent notebooks. They share no code and no files.
+
+| Notebook | Question | Input |
+| --- | --- | --- |
+| `ข้อ_1_Data_Wrangling.ipynb` | 1, Data Wrangling | `Q1 Data.csv` (not in the repository) |
+| `ข้อ_2_Machine_Learning_Mini_Task.ipynb` | 2, Machine Learning Mini Task | `Q2 Data.csv` (not in the repository) |
+| `ข้อ_3_Logic_&_Problem_Solving.ipynb` | 3, Logic & Problem Solving | none |
+
+## System Workflow
 
 - `ข้อ_1_Data_Wrangling.ipynb` (Question 1) cleans a table with the columns
   `id`, `department`, `work_hours` and `performance_score`. It:
@@ -29,19 +49,14 @@ The notebook file names start with `ข้อ`, Thai for "question", so `ข้�
   - keeps the schedules where nobody works all three days,
   - ranks them by workload spread and pair variety, and picks the best two.
 
-## Why
-
-The repository name and the question-numbered notebook names show that this is
-a submission for a data scientist test. The repository does not name the company or test.
-
-## Tech stack
+## Tech Stack
 
 - Python 3 in Google Colab
 - pandas and NumPy
 - scikit-learn and Matplotlib (Question 2)
 - `itertools` and `collections.Counter` (Question 3)
 
-## How to run
+## Quick Start
 
 The input files `Q1 Data.csv` and `Q2 Data.csv` are not in the repository.
 Question 3 needs no input file.
@@ -58,7 +73,13 @@ pip install pandas numpy scikit-learn matplotlib notebook
 jupyter notebook
 ```
 
-## Example
+Each notebook also has a `!pip install` cell near the top.
+
+## Configuration
+
+The notebooks use no environment variables. The settings are fixed in the cells. Question 2 uses `test_size=0.20`, `random_state=42` and `stratify=y` for the split, and `LogisticRegression(solver='liblinear', max_iter=1000, class_weight='balanced')` after a `StandardScaler`.
+
+## Usage
 
 Question 3 ends with the two best schedules:
 
@@ -69,7 +90,41 @@ Question 3 ends with the two best schedules:
 
 Each schedule uses a different pair every day, and nobody works all three days.
 
-## Limits
+## Project Structure
+
+All files sit in the repository root, except the banner image.
+
+```text
+ข้อ_1_Data_Wrangling.ipynb                Question 1: data wrangling
+ข้อ_2_Machine_Learning_Mini_Task.ipynb    Question 2: logistic regression
+ข้อ_3_Logic_&_Problem_Solving.ipynb       Question 3: duty schedule
+docs/banner.png                           Banner image
+README.md                                 This file
+```
+
+## Testing & Evaluation
+
+This repository has no automated tests. Question 2 evaluates its model on the 20% test split with accuracy, a confusion matrix and a classification report.
+
+## Deployment
+
+There is no deployment setup; the notebooks run in Google Colab or local Jupyter only.
+
+## Monitoring & Observability
+
+The notebooks have no logging or monitoring. They show their results in the cell outputs.
+
+## Security
+
+The notebooks use no secrets or environment variables. Questions 1 and 2 read a CSV file that you upload or place next to the notebook.
+
+## Troubleshooting
+
+- **The first cell fails outside Colab.** The upload cell imports `google.colab`, which works only in Google Colab. Skip it and put the CSV file next to the notebook.
+- **`Q1 Data.csv` or `Q2 Data.csv` is not found.** The files are not in the repository. Upload them in Colab, or place them next to the notebook.
+- **Question 1 shows a pandas warning.** `fillna(..., inplace=True)` on a column causes it.
+
+## Known Limitations
 
 - The repository does not contain the input data or the test questions.
 - The first cell of Questions 1 and 2 works only in Google Colab.
@@ -77,6 +132,17 @@ Each schedule uses a different pair every day, and nobody works all three days.
 - Question 3 works only for four people and three days.
 - The repository has no requirements file.
 
-## Licence
+## Contributing
+
+This is a test submission kept as a personal project. Open an issue to report a bug or suggest a change.
+
+## Documentation
+
+- This README and the code comments and notes inside the notebooks.
+- Portfolio: https://suphanut.pages.dev
+
+## License & Ownership
 
 This repository has no licence file, so default copyright applies.
+
+Maintained by fluke-suphanut.
