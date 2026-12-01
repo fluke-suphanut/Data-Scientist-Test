@@ -92,13 +92,12 @@ Each schedule uses a different pair every day, and nobody works all three days.
 
 ## Project Structure
 
-All files sit in the repository root, except the banner image.
+All files sit in the repository root.
 
 ```text
 ข้อ_1_Data_Wrangling.ipynb                Question 1: data wrangling
 ข้อ_2_Machine_Learning_Mini_Task.ipynb    Question 2: logistic regression
 ข้อ_3_Logic_&_Problem_Solving.ipynb       Question 3: duty schedule
-docs/banner.png                           Banner image
 README.md                                 This file
 ```
 
