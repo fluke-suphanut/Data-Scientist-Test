@@ -99,6 +99,7 @@ All files sit in the repository root.
 ข้อ_2_Machine_Learning_Mini_Task.ipynb    Question 2: logistic regression
 ข้อ_3_Logic_&_Problem_Solving.ipynb       Question 3: duty schedule
 README.md                                 This file
+.gitignore                                Files that Git does not track.
 ```
 
 ## Testing & Evaluation
@@ -142,6 +143,6 @@ This is a test submission kept as a personal project. Open an issue to report a 
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
